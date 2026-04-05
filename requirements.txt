@@ -1,0 +1,23 @@
+# Core
+python-telegram-bot>=20.0
+aiohttp>=3.9.0
+
+# Data & API
+requests>=2.31.0
+websockets>=12.0
+
+# Database
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+
+# Analytics
+pandas>=2.1.0
+numpy>=1.24.0
+
+# Monitoring
+python-dotenv>=1.0.0
+loguru>=0.7.0
+
+# Crypto (для подписи Bybit API)
+pycryptodome>=3.18.0
+
